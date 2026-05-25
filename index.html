@@ -522,23 +522,15 @@
 }
 
 .project-image {
-  height: 220px;
+  width: 100%;
   background: #111827;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .project-image img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: 500px;
+  display: block;
 }
-
-.project-content {
-  padding: 28px;
-}
-
 .project-content h3 {
   font-size: 22px;
   margin-bottom: 14px;
@@ -983,7 +975,7 @@
       <div class="hero-left">
         <h1>Anusha K N</h1>
         <h2>Building Skills in DevOps, CI/CD & Cloud Technologies</h2>
-        <p>Final-year Computer Science student with a strong interest in DevOps and Cloud technologies. Currently building hands-on experience in CI/CD pipelines, Docker, cloud fundamentals, and automation while strengthening my practical understanding through real-world projects.</p>
+        <p>Computer Science Engineering graduate with a strong interest in DevOps and Cloud technologies. Currently learning and building hands-on experience in Docker, GitHub Actions, CI/CD basics, Linux, and cloud deployment through projects and practical exposure. Passionate about automation workflows and scalable application deployment.</p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">Explore Projects</a>
           <a href="resume.pdf" download class="btn btn-outline">Download CV</a>
@@ -1008,50 +1000,54 @@
     <h2 class="section-title">About Me</h2>
 
     <div class="about-card">
-      <!-- Intro + Highlights -->
+
+      <!-- Intro -->
       <div class="about-intro-box">
         <p class="intro-lead">
-          Final-year <span class="highlight">Computer Science</span> student
-          deeply passionate about <span class="highlight">DevOps</span>
-          <span class="highlight">Engineering</span>.
+          Computer Science Engineering graduate with a strong interest in
+          <span class="highlight">DevOps</span> and
+          <span class="highlight">Cloud Technologies</span>.
         </p>
 
-        <p> 
-        </p>
-  I’m actively developing practical skills in CI/CD pipelines, Docker containerization,<br>
-  cloud infrastructure (AWS & GCP), and Terraform-based Infrastructure as Code.
-  My goal is to bridge development and operations for delivering reliable, production-grade systems.
-</p>
+        <p class="intro-text">
+          Currently learning and building practical skills in Docker,
+          GitHub Actions, CI/CD basics, Linux, and cloud deployment
+          through projects and hands-on experience.
         </p>
       </div>
 
-      <!-- Key Focus Areas -->
+      <!-- Focus Areas -->
       <div class="focus-areas">
+
         <div class="focus-item">
           <div class="focus-icon">⚡</div>
-          <h3>CI/CD & GitOps</h3>
-          <p>GitHub Actions, ArgoCD, automated pipelines</p>
+          <h3>CI/CD Basics</h3>
+          <p>GitHub Actions, deployment workflows, automation basics</p>
         </div>
+
         <div class="focus-item">
           <div class="focus-icon">🐳</div>
           <h3>Containerization</h3>
-          <p>Docker, Kubernetes basics, multi-container apps</p>
+          <p>Docker fundamentals and application deployment basics</p>
         </div>
+
         <div class="focus-item">
           <div class="focus-icon">☁️</div>
-          <h3>Cloud Fundamentals</h3>
-          <p>AWS core services, GCP basics, IaC with Terraform</p>
+          <h3>Cloud & Deployment</h3>
+          <p>Render deployment, GitHub integration, cloud fundamentals</p>
         </div>
+
       </div>
 
-      <!-- Placement Callout -->
+      <!-- Opportunities -->
       <div class="placement-box">
-        <h3>Open to Placement Opportunities</h3>
+        <h3>Open to Opportunities</h3>
         <p>
-          Seeking a role where I can contribute meaningfully, learn rapidly, 
-          and grow into a strong DevOps Engineer.
+          Seeking opportunities to learn, contribute, and grow in
+          DevOps and Cloud technologies.
         </p>
       </div>
+
     </div>
   </div>
 </section>
@@ -1115,7 +1111,7 @@
 
       <div class="cert-card">
         <div class="cert-icon">🅶</div>
-        <h3>Google loud omputing Foundations(NPTEL)</h3>
+        <h3>Google Cloud Computing Foundations (NPTEL)</h3>
         <a href="https://raw.githubusercontent.com/anushanemaraj/Certificates/main/Google%20Cloud%20Computing%20Foundations(NPTEL).pdf" 
    target="_blank" 
    class="cert-link">
@@ -1127,7 +1123,7 @@
 
       <div class="cert-card">
         <div class="cert-icon">J</div>
-        <h3>TalentNext Course(Java Full Stack) </h3>
+        <h3>TalentNext Course (Java Full Stack) </h3>
         <a href="https://raw.githubusercontent.com/anushanemaraj/Certificates/main/Wipro%20certificate.pdf"
    target="_blank" 
    class="cert-link">
@@ -1144,99 +1140,89 @@
 
   <div class="projects-grid">
 
-    <!-- Project 1 -->
-    <div class="project-card">
-      <div class="project-image">
-        <img src="emotion-project.png" alt="Emotion Integrated Smart Attendance">
-      </div>
-
-      <div class="project-content">
-        <h3>Emotion Integrated Smart Attendance System</h3>
-
-        <p>
-          AI-powered attendance system with facial recognition and real-time 
-          emotion detection to identify prolonged sadness or disengagement.
-        </p>
-
-        <div class="tech-stack">
-          <span>Python</span>
-          <span>Streamlit</span>
-          <span>DeepFace</span>
-          <span>OpenCV</span>
-          <span>Pandas</span>
-        </div>
-
-        <div class="project-links">
-          <a href="https://github.com/anushanemaraj/Emotion-Integrated-Smart-Attendance-System" 
-             target="_blank" class="project-btn github-btn">
-             GitHub
-          </a>
-
-          
-        </div>
-
-      </div>
-    </div>
-
     <!-- Project 2 -->
-    <div class="project-card">
-      <div class="project-image">
-        <img src="AI Deployment.png" alt="AI Deployment Risk Predictor">
-      </div>
+<div class="project-card">
+  <div class="project-image">
+    <img src="drowsiness-project.png" alt="Driver Drowsiness Detection System">
+  </div>
 
-      <div class="project-content">
-        <h3>AI Deployment Risk Predictor System</h3>
+  <div class="project-content">
+    <h3>AI Driver Drowsiness Detection System</h3>
 
-        <p>
-          AI-powered system that predicts deployment risks using CI/CD logs, test reports, and historical build data by applying machine learning to detect potential failure patterns before production release.
-        </p>
+    <p>
+      Real-time AI-powered driver monitoring application that detects 
+      drowsiness and yawning using computer vision and facial landmark tracking 
+      to improve road safety and prevent accidents.
+    </p>
 
-        <div class="tech-stack">
-          <span>Python</span>
-          <span>FastAPI</span>
-          <span>scikit-learn</span>
-          <span>Docker</span>
-          <span>GitHub Actions</span>
-        </div>
-
-        <div class="project-links">
-          <a href="https://github.com/YOUR_USERNAME/ai-deployment-risk-predictor" 
-             target="_blank" class="project-btn github-btn">
-             GitHub
-          </a>
-
-          
-        </div>
-
-      </div>
+    <div class="tech-stack">
+      <span>Python</span>
+      <span>Flask</span>
+      <span>OpenCV</span>
+      <span>MediaPipe</span>
+      <span>Machine Learning</span>
     </div>
+
+    <div class="project-links">
+      <a href="https://github.com/anushanemaraj/Driver-Drowsiness-Detection" 
+         target="_blank" class="project-btn github-btn">
+         GitHub
+      </a>
+
+      <a href="YOUR_RENDER_LINK_HERE" 
+         target="_blank" class="project-btn live-btn">
+         Live Demo
+      </a>
+    </div>
+
+  </div>
+</div>
+   
 
   </div>
 </section>
   <!-- ADDED: Currently Learning -->
 <section id="learning">
   <h2 class="section-title">Currently Learning</h2>
+
   <div class="learning-grid">
+
     <div class="learning-item">
       <div class="learning-icon">☁️</div>
-      <h3>DevOps & Cloud Engineering</h3>
-      <p>Linux, AWS (EC2, IAM, VPC), Infrastructure fundamentals, networking basics</p>
-      <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+      <h3>DevOps & Cloud Basics</h3>
+      <p>
+        Linux basics, cloud fundamentals, deployment workflows,
+        and networking concepts
+      </p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 55%;"></div>
+      </div>
     </div>
 
     <div class="learning-item">
       <div class="learning-icon">🛠️</div>
-      <h3>Infrastructure as Code & Automation</h3>
-      <p>Terraform (state, modules), CI/CD pipelines, Jenkins, GitHub Actions</p>
-      <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+      <h3>Automation & CI/CD</h3>
+      <p>
+        GitHub Actions, CI/CD basics, version control,
+        and deployment automation
+      </p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 45%;"></div>
+      </div>
     </div>
 
     <div class="learning-item">
-      <div class="learning-icon">☸️</div>
-      <h3>Containers & Kubernetes</h3>
-      <p>Docker, Kubernetes architecture, deployments, services, troubleshooting</p>
-      <div class="progress-bar"><div class="progress" style="width: 30%;"></div></div>
+      <div class="learning-icon">🐳</div>
+      <h3>Containers & Deployment</h3>
+      <p>
+        Docker fundamentals, application deployment,
+        and containerization basics
+      </p>
+      <div class="progress-bar">
+        <div class="progress" style="width: 35%;"></div>
+      </div>
     </div>
+
   </div>
 </section>
 
